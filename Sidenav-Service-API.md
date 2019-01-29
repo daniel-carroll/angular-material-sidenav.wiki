@@ -1,5 +1,3 @@
-## Sidenav Service API
-
 **setSidenav(sidenav: MatSidenav)**
 
 Method that is used to set your sidenav. Allows you to access the sidenav through the service
