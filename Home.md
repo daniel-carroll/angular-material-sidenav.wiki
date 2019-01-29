@@ -9,3 +9,5 @@ projects so i figured i would upload it to npm
 [API Documentation](https://github.com/Daniel-Carroll/angular-material-sidenav/wiki/Sidenav-Service-API)
 
 [Demo](https://angular-awptjv.stackblitz.io/)
+
+[Edit Demo](https://stackblitz.com/edit/angular-awptjv?file=src%2Fapp%2Fapp.module.ts)
