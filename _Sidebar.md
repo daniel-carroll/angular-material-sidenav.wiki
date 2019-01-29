@@ -1,0 +1,1 @@
+[How to set up](https://github.com/Daniel-Carroll/angular-material-sidenav/wiki/Installation#how-to-set-up)
