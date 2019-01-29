@@ -140,6 +140,8 @@ Step 4:
 add theme file at the root of your application and import angular theming
 and sidenav theme
 
+Use whatever font you like, I prefer IBM Plex Sans found here: https://fonts.google.com/specimen/IBM+Plex+Sans
+
 ```scss
 @import '~@angular/material/theming';
 @import 'responsive-angular-sidenav/_theme.scss';
